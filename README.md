@@ -28,7 +28,7 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [GitHub Repository](https://github.com/Marco64-bit/blog-preview-card)
+- Solution URL: [Frontend Mentor](https://www.frontendmentor.io/solutions/blog-preview-card-using-flexbox-99Uj9zg8nU)
 - Live Site URL: [Netlify Site](https://blog-preview-card2.netlify.app/)
 
 ## My process
